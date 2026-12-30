@@ -1,6 +1,6 @@
 cask "oto" do
-  version "0.1.0"
-  sha256 "e31fbaa15e4c4ed484f582ac131cdf0d8e0a82dd9211cc97e92b1cb419eeced6"
+  version "0.2.0"
+  sha256 "c07ed3d9011bcec899209fad113c373e0b00417b132ae5b3be52c80803a6b038"
 
   url "https://github.com/tiagem/oto/releases/download/v#{version}/Oto-#{version}.zip"
   name "Oto"
